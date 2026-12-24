@@ -4,9 +4,9 @@ An ESP32-based 4WD rescue robot designed to explore narrow and hard-to-reach are
 
 ## 📸 Project Preview
 ### Rescue Vehicle
-![Rescue Car](Car.png)
+![Rescue Car](Images/Car.png)
 ### Web Dashboard
-![Web Dashboard](Dashboard.png)
+![Web Dashboard](Images/Dashboard.png)
 ### Wiring & power
 ![Wiring & power](Circuit-Diagram/Wiring_Power_Diagram.png)
 
