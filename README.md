@@ -3,107 +3,106 @@
 An ESP32-based 4WD rescue robot designed to explore narrow and hard-to-reach areas. The project uses a camera, motion detection, and obstacle detection to support remote monitoring and rescue operations.
 
 ## 📸 Project Preview
-
+### Rescue Vehicle
 ![Rescue Car](Car.png)
-
+### Web Dashboard
 ![Web Dashboard](Dashboard.png)
-
+### Wiring & power
 ![Wiring & power](Wiring_Diagram.png)
 
 ## 🚀 Features
 
-- **Wi-Fi Remote Control:** Control the vehicle through a web-based dashboard.
-- **Live Camera:** View surroundings using the ESP32-CAM.
-- **Obstacle Detection:** HC-SR04 ultrasonic sensor measures nearby objects.
-- **Motion Detection:** PIR sensor detects movement.
-- **Camera Position Control:** SG90 servo provides vertical camera movement.
-- **4WD Movement:** Four DC motors provide movement in different directions.
-- **Real-Time Monitoring:** View sensor information through the dashboard.
+- Wi-Fi-based remote vehicle control.
+- Live video streaming using ESP32-CAM.
+- Obstacle detection using HC-SR04.
+- Motion detection using PIR sensor.
+- Vertical camera movement using SG90 servo.
+- Four-wheel drive motor control.
+- Web dashboard with sensor monitoring.
+- Adjustable motor speed and camera position.
 
-## 🛠️ Components Used
+## 🛠️ Hardware Components
 
 | Component | Purpose |
 |---|---|
 | ESP32 DevKit V1 | Main controller |
-| ESP32-CAM (AI Thinker) | Live video streaming |
-| L298N Motor Driver | Motor control |
+| AI Thinker ESP32-CAM | Camera and video |
+| L298N | Motor driver |
 | 4× TT DC Motors | Vehicle movement |
 | HC-SR04 | Distance measurement |
 | PIR Sensor | Motion detection |
-| SG90 Servo | Camera vertical movement |
-| 2× 18650 Batteries | Power supply |
-| LM2596 Buck Converter | Voltage regulation |
+| SG90 Servo | Camera movement |
+| 2× 18650 Batteries | Power source |
+| LM2596 | Voltage regulation |
 | 4WD Chassis | Vehicle body |
 
-## 💻 Software and Tools
+## 💻 Software Used
 
 - Arduino IDE
-- ESP32 Board Package
+- ESP32 Arduino Core
 - ESP32Servo Library
-- HTML, CSS and JavaScript
-- Wi-Fi Web Server
-
-## 📂 Repository Structure
-
-```text
-ESP32-Earthquake-Rescue-Car/
-│
-├── Car_Esp32_dev.ino
-├── Cam.ino
-├── Car.png
-├── Dashboard.png
-├── README.md
-├── LICENSE
-└── .gitignore
-```
+- HTML
+- CSS
+- JavaScript
 
 ## ⚙️ How It Works
 
-1. The ESP32 DevKit controls the vehicle and reads sensor data.
-2. The ultrasonic sensor measures the distance to nearby obstacles.
-3. The PIR sensor detects movement.
-4. The ESP32-CAM provides a live camera view.
-5. The L298N motor driver controls the four motors.
-6. A web dashboard allows remote vehicle control and sensor monitoring.
+The ESP32 DevKit acts as the main controller. It receives commands from a web dashboard and controls the vehicle's motors.
 
-## 🔌 Getting Started
+The ultrasonic sensor measures nearby obstacles, while the PIR sensor detects movement. The ESP32-CAM provides a live view of the surroundings.
 
-1. Install the Arduino IDE.
+Users can control the vehicle and monitor sensor information through a Wi-Fi-connected dashboard.
+
+## 📂 Project Structure
+
+- `ESP32-Code/` – Main vehicle controller.
+- `ESP32-CAM/` – Camera program.
+- `Images/` – Project photos and dashboard.
+- `Circuit-Diagram/` – Wiring and power diagrams.
+- `Documentation/` – Setup guides and project report.
+
+## 🔧 Installation
+
+1. Install Arduino IDE.
 2. Install the ESP32 board package.
-3. Download or clone this repository.
-4. Open `Car_Esp32_dev.ino` in Arduino IDE.
+3. Download this repository.
+4. Open the main ESP32 program.
 5. Install the required libraries.
-6. Configure your Wi-Fi credentials.
+6. Enter your own Wi-Fi credentials.
 7. Select the correct ESP32 board and COM port.
-8. Upload the code to the ESP32 DevKit.
-9. Upload the camera code to the ESP32-CAM separately.
-10. Connect to the dashboard using the ESP32's IP address.
+8. Upload the main program.
+9. Upload the camera program to the ESP32-CAM separately.
+10. Connect to the dashboard using the ESP32 IP address.
 
-**Note:** Check the wiring diagrams and configure the correct Wi-Fi credentials before uploading.
+See the Documentation folder for more details.
 
-## 🎯 Project Goals
+## 🎯 Project Goal
 
-The goal is to develop an affordable robotic vehicle that can explore areas that may be difficult or unsafe for humans to access.
+The goal is to develop an affordable robotic vehicle that can explore spaces that may be difficult or unsafe for people to enter.
 
-This project also provides a practical learning platform for students and hobbyists interested in robotics, embedded systems, and IoT.
+This project is also intended to help students and hobbyists learn about ESP32, robotics, electronics, and IoT.
 
 ## 🔮 Future Improvements
 
-- Automated obstacle avoidance
-- Improved movement detection
-- Better camera monitoring
-- Improved power management
-- More intelligent navigation
-- Additional environmental sensors
+- Automatic obstacle avoidance.
+- Improved movement detection.
+- Better camera monitoring.
+- More reliable power management.
+- Intelligent navigation.
+- Additional sensors.
 
 ## 🤝 Contributions
 
-Suggestions, improvements, and contributions are welcome. Feel free to fork this repository and develop your own version.
+Contributions, suggestions, and improvements are welcome.
+
+Feel free to fork the project and create your own version.
 
 ## 📜 License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
+
+See the LICENSE file for details.
 
 ---
 
-**Developed as an educational robotics and IoT project.**
+**Built as an educational robotics and IoT project.**
