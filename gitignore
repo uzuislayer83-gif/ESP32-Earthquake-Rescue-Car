@@ -1,0 +1,35 @@
+
+# Arduino IDE
+*.elf
+*.hex
+*.bin
+*.map
+*.eep
+*.o
+*.a
+
+# Compiled files
+build/
+out/
+.cache/
+
+# Arduino temporary files
+*.tmp
+*.bak
+*.orig
+*.swp
+
+# IDE settings
+.vscode/
+.idea/
+*.sln
+*.suo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets and WiFi credentials
+secrets.h
+credentials.h
