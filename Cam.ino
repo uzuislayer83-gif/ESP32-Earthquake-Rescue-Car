@@ -8,8 +8,8 @@
 // WIFI SETTINGS
 // ==========================================
 
-const char* ssid = "UZI";
-const char* password = "12345678";
+const char* ssid = "Your WIFI Name";
+const char* password = "Your WIFI Password";
 
 // Main camera control server: port 80
 WebServer server(80);
