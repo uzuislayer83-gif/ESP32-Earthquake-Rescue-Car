@@ -3,12 +3,12 @@
 An ESP32-based 4WD rescue robot designed to explore narrow and hard-to-reach areas. The project uses a camera, motion detection, and obstacle detection to support remote monitoring and rescue operations.
 
 ## 📸 Project Preview
-
+**Rescue Car**
 ![Rescue Car](Car.png)
-
+**Web Dashboard**
 ![Web Dashboard](Dashboard.png)
-
-![Wiring & power](Wiring_&_Power_Distribution_Diagram.jpg)
+**Wiring & power**
+![Wiring & power](Wiring_&_Power_Distribution_Diagram.png)
 
 ## 🚀 Features
 
