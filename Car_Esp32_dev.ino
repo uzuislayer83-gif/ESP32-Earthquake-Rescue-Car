@@ -7,8 +7,8 @@
 // WIFI SETTINGS
 // ======================================
 
-const char* ssid = "UZI";
-const char* password = "12345678";
+const char* ssid = "Your WIFI Name";
+const char* password = "Your WIFI Password";
 
 WebServer server(80);
 
